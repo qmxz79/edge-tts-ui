@@ -1,0 +1,5 @@
+PyQt5
+edge_tts
+lameenc
+pysrt
+requests
